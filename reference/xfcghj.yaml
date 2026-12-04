@@ -4,6 +4,7 @@ x-stoplight:
 info:
   title: xfcghj
   version: '1.0'
+  description: khgfd
 servers:
   - url: 'http://localhost:3000'
 paths:
